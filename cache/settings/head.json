@@ -385,6 +385,10 @@
   },
   {
     "alias_for": "",
+    "name": "s3_request_payer"
+  },
+  {
+    "alias_for": "",
     "name": "azure_use_adaptive_timeouts"
   },
   {
@@ -2490,6 +2494,10 @@
   {
     "alias_for": "",
     "name": "read_in_order_use_buffering"
+  },
+  {
+    "alias_for": "",
+    "name": "read_in_order_max_bytes_to_prefetch"
   },
   {
     "alias_for": "",
@@ -4953,6 +4961,10 @@
   },
   {
     "alias_for": "",
+    "name": "automatic_parallel_replicas_undecided_retry_after_executions"
+  },
+  {
+    "alias_for": "",
     "name": "automatic_parallel_replicas_max_duplicated_read_ratio"
   },
   {
@@ -4982,6 +4994,10 @@
   {
     "alias_for": "",
     "name": "parallel_replica_offset"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_group_by_top_k"
   },
   {
     "alias_for": "",
@@ -7674,6 +7690,10 @@
   {
     "alias_for": "",
     "name": "output_format_parquet_use_alp_encoding"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_parquet_use_data_page_v2"
   },
   {
     "alias_for": "",

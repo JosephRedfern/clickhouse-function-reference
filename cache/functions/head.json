@@ -11078,11 +11078,11 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `vec` \u2014 Vector to assign. Its dimension must match the dimension of the centroids. Widths other than `Float32` are converted to `Float32`, which is what the scoring kernel uses. [`Array(Float32)`](/reference/data-types/array) or [`Array(Float64)`](/reference/data-types/array) or [`Array(BFloat16)`](/reference/data-types/array)\\n- `centroids` \u2014 The centroids to score against, which must be constant. Given as an array of equally sized, non-empty float arrays, the id then being the 0-based position in that array; or as the name of a `Dictionary` with an attribute `cid` of an unsigned integer type that fits `UInt32` and an attribute `vec` of type `Array(Float32)`, the id then being `cid`. The dictionary is read once and cached until it reloads. [`Array(Array(Float32))`](/reference/data-types/array) or [`Array(Array(Float64))`](/reference/data-types/array) or [`Array(Array(BFloat16))`](/reference/data-types/array) or [`String`](/reference/data-types/string)\\n",
+    "arguments": "- `vec` \u2014 Vector to assign. Its dimension must match the dimension of the centroids. Element types other than `Float32` are converted to `Float32`, which is what the scoring kernel uses. [`Array(Float32)`](/reference/data-types/array) or [`Array(Float64)`](/reference/data-types/array) or [`Array(BFloat16)`](/reference/data-types/array) or [`Array(Int8)`](/reference/data-types/array) or [`Array(UInt8)`](/reference/data-types/array)\\n- `centroids` \u2014 The centroids to score against, which must be constant. Given as an array of equally sized, non-empty arrays with any of the element types accepted for `vec` (not necessarily the same one), the id then being the 0-based position in that array; or as the name of a `Dictionary` with an attribute `cid` of an unsigned integer type that fits `UInt32` and an attribute `vec` of type `Array(Float32)`, the id then being `cid`. The dictionary is read once and cached until it reloads. [`Array(Array(Float32))`](/reference/data-types/array) or [`Array(Array(Float64))`](/reference/data-types/array) or [`Array(Array(BFloat16))`](/reference/data-types/array) or [`Array(Array(Int8))`](/reference/data-types/array) or [`Array(Array(UInt8))`](/reference/data-types/array) or [`String`](/reference/data-types/string)\\n",
     "case_insensitive": "0",
     "categories": "Machine Learning",
     "create_query": "",
-    "description": "Returns the id of the nearest (L2) centroid to a vector. The centroids are given as a constant array of float arrays, where the id is the 0-based position in that array, or as the name of a `Dictionary` holding the attributes `cid` and `vec`, where the id is `cid`.",
+    "description": "Returns the id of the nearest (L2) centroid to a vector. The centroids are given as a constant array of arrays, where the id is the 0-based position in that array, or as the name of a `Dictionary` holding the attributes `cid` and `vec`, where the id is `cid`.",
     "deterministic": "0",
     "examples": "**Inline centroids**\\n\\n```sql title=Query\\nSELECT assignCentroid([1.0, 2.0]::Array(Float32), [[0.0, 0.0], [1.0, 2.0]]::Array(Array(Float32)))\\n```\\n\\n```response title=Response\\n1\\n```\\n\\n",
     "higher_order": "0",
@@ -37051,7 +37051,7 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `vec` \u2014 Vectors to cluster. Every row must have the same dimension, and every coordinate must be finite. Widths other than `Float32` are converted to `Float32`, which is what the training kernels use. [`Array(Float32)`](/reference/data-types/array) or [`Array(Float64)`](/reference/data-types/array) or [`Array(BFloat16)`](/reference/data-types/array)\\n",
+    "arguments": "- `vec` \u2014 Vectors to cluster. Every row must have the same dimension, and every coordinate must be finite. Element types other than `Float32` are converted to `Float32`, which is what the training kernels use. [`Array(Float32)`](/reference/data-types/array) or [`Array(Float64)`](/reference/data-types/array) or [`Array(BFloat16)`](/reference/data-types/array) or [`Array(Int8)`](/reference/data-types/array) or [`Array(UInt8)`](/reference/data-types/array)\\n",
     "case_insensitive": "0",
     "categories": "Machine Learning",
     "create_query": "",
