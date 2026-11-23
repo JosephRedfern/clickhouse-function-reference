@@ -757,6 +757,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_move_to_prewhere_respect_short_circuit"
+  },
+  {
+    "alias_for": "",
     "name": "apply_string_filters_during_scan"
   },
   {
