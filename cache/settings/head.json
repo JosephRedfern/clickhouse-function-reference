@@ -1357,6 +1357,10 @@
   },
   {
     "alias_for": "",
+    "name": "log_query_plans_probability"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_product_mode"
   },
   {
@@ -5102,6 +5106,10 @@
   {
     "alias_for": "",
     "name": "distributed_index_analysis_for_non_shared_merge_tree"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_index_analysis_on_stateless_workers"
   },
   {
     "alias_for": "",

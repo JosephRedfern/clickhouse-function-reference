@@ -1449,6 +1449,9 @@
     "name": "RESUME"
   },
   {
+    "name": "RETURNING"
+  },
+  {
     "name": "RETURNS"
   },
   {
@@ -1506,6 +1509,9 @@
     "name": "SECONDS"
   },
   {
+    "name": "SEGMENTS"
+  },
+  {
     "name": "SELECT"
   },
   {
@@ -1548,6 +1554,9 @@
     "name": "SETTINGS"
   },
   {
+    "name": "SHARDS"
+  },
+  {
     "name": "SHARED"
   },
   {
@@ -1576,6 +1585,9 @@
   },
   {
     "name": "SHOW"
+  },
+  {
+    "name": "SHUFFLE"
   },
   {
     "name": "SIGNED"
