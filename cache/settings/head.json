@@ -1361,6 +1361,14 @@
   },
   {
     "alias_for": "",
+    "name": "log_query_plans_time"
+  },
+  {
+    "alias_for": "",
+    "name": "log_query_plans_join_matches"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_product_mode"
   },
   {
@@ -3814,6 +3822,10 @@
   {
     "alias_for": "",
     "name": "query_plan_short_circuit_constant_false_join"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_remove_unused_joins"
   },
   {
     "alias_for": "",
