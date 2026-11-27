@@ -381,6 +381,10 @@
   },
   {
     "alias_for": "",
+    "name": "s3_list_object_parallelism"
+  },
+  {
+    "alias_for": "",
     "name": "s3_use_adaptive_timeouts"
   },
   {
@@ -1562,6 +1566,10 @@
   {
     "alias_for": "",
     "name": "query_plan_join_shard_by_pk_ranges"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_join_multiway_merge"
   },
   {
     "alias_for": "",
@@ -3693,6 +3701,10 @@
   },
   {
     "alias_for": "",
+    "name": "rewrite_intersect_except_distinct_to_join"
+  },
+  {
+    "alias_for": "",
     "name": "max_streams_for_union_step"
   },
   {
@@ -4166,6 +4178,10 @@
   {
     "alias_for": "",
     "name": "async_insert_use_adaptive_busy_timeout"
+  },
+  {
+    "alias_for": "",
+    "name": "async_insert_use_deduplication_cache"
   },
   {
     "alias_for": "",
@@ -5822,6 +5838,10 @@
   {
     "alias_for": "",
     "name": "use_text_index_like_evaluation_by_dictionary_scan"
+  },
+  {
+    "alias_for": "",
+    "name": "use_text_index_for_substring_search"
   },
   {
     "alias_for": "",
