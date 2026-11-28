@@ -97,6 +97,10 @@
   },
   {
     "alias_for": "",
+    "name": "max_generic_compression_threads"
+  },
+  {
+    "alias_for": "",
     "name": "max_insert_delayed_streams_for_parallel_write"
   },
   {
