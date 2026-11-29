@@ -3569,6 +3569,10 @@
   },
   {
     "alias_for": "",
+    "name": "window_sliding_aggregation_min_frame_rows"
+  },
+  {
+    "alias_for": "",
     "name": "min_hit_rate_to_use_consecutive_keys_optimization"
   },
   {
