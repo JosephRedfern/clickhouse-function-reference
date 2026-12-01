@@ -2525,6 +2525,10 @@
   },
   {
     "alias_for": "",
+    "name": "adaptive_aggregator_combine_arg_min_max"
+  },
+  {
+    "alias_for": "",
     "name": "read_in_order_use_buffering"
   },
   {
@@ -2890,6 +2894,10 @@
   {
     "alias_for": "",
     "name": "optimize_normalize_count_variants"
+  },
+  {
+    "alias_for": "",
+    "name": "optimize_redundant_distinct_in_aggregate_functions"
   },
   {
     "alias_for": "",
@@ -3433,6 +3441,10 @@
   },
   {
     "alias_for": "",
+    "name": "force_primary_key_reverse_order"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_rewrite_sum_if_to_count_if"
   },
   {
@@ -3806,6 +3818,10 @@
   {
     "alias_for": "",
     "name": "query_plan_push_limit_by_into_sort"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_push_down_limit_below_limit_by"
   },
   {
     "alias_for": "",
@@ -4674,6 +4690,10 @@
   {
     "alias_for": "",
     "name": "optimize_inverse_dictionary_lookup"
+  },
+  {
+    "alias_for": "",
+    "name": "throw_on_unknown_storage_setting"
   },
   {
     "alias_for": "",
@@ -5757,6 +5777,10 @@
   },
   {
     "alias_for": "",
+    "name": "enable_wallaby_codec"
+  },
+  {
+    "alias_for": "",
     "name": "enable_gdeflate_codec"
   },
   {
@@ -5978,10 +6002,6 @@
   {
     "alias_for": "",
     "name": "enable_trino_dialect"
-  },
-  {
-    "alias_for": "",
-    "name": "enable_adaptive_memory_spill_scheduler"
   },
   {
     "alias_for": "",
@@ -6918,6 +6938,10 @@
   {
     "alias_for": "",
     "name": "iceberg_file_entries_queue_size"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_adaptive_memory_spill_scheduler"
   },
   {
     "alias_for": "",

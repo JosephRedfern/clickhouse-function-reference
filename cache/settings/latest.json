@@ -4137,6 +4137,10 @@
   },
   {
     "alias_for": "",
+    "name": "async_insert_use_deduplication_cache"
+  },
+  {
+    "alias_for": "",
     "name": "async_insert_busy_timeout_min_ms"
   },
   {
