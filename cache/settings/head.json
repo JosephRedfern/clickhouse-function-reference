@@ -241,6 +241,10 @@
   },
   {
     "alias_for": "",
+    "name": "pulsar_max_wait_ms"
+  },
+  {
+    "alias_for": "",
     "name": "poll_interval"
   },
   {
@@ -450,6 +454,10 @@
   {
     "alias_for": "",
     "name": "s3_validate_etag_on_read"
+  },
+  {
+    "alias_for": "",
+    "name": "use_native_gcs"
   },
   {
     "alias_for": "",
@@ -1574,6 +1582,10 @@
   {
     "alias_for": "",
     "name": "query_plan_join_shard_by_pk_ranges"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_join_shard_by_partitions"
   },
   {
     "alias_for": "",
@@ -4077,6 +4089,10 @@
   },
   {
     "alias_for": "",
+    "name": "http_put_create_table_with_inferred_schema_if_not_exists"
+  },
+  {
+    "alias_for": "",
     "name": "http_allow_filters_as_path"
   },
   {
@@ -5157,6 +5173,10 @@
   },
   {
     "alias_for": "",
+    "name": "sql_security_view_isolation"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_index_analysis"
   },
   {
@@ -5290,6 +5310,10 @@
   {
     "alias_for": "",
     "name": "vector_search_use_quantized_codes"
+  },
+  {
+    "alias_for": "",
+    "name": "vector_search_quantized_codes_with_rescoring"
   },
   {
     "alias_for": "",
@@ -5746,6 +5770,10 @@
   {
     "alias_for": "",
     "name": "time_series_prefer_recent_samples_table"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_pulsar"
   },
   {
     "alias_for": "",
@@ -7134,6 +7162,10 @@
   {
     "alias_for": "",
     "name": "input_format_vortex_preserve_order"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_vortex_max_block_size"
   },
   {
     "alias_for": "",
