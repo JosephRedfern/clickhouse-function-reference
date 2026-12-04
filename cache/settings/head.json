@@ -5445,6 +5445,10 @@
   },
   {
     "alias_for": "",
+    "name": "iceberg_insert_snapshot_interval_minutes"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_insert_max_partitions"
   },
   {
@@ -5626,6 +5630,10 @@
   {
     "alias_for": "",
     "name": "enable_robin_hood_hash_for_joins"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_robin_hood_hash_under_memory_pressure"
   },
   {
     "alias_for": "",
