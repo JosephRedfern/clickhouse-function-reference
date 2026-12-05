@@ -629,6 +629,14 @@
   },
   {
     "alias_for": "",
+    "name": "bigquery_use_storage_read_api"
+  },
+  {
+    "alias_for": "",
+    "name": "bigquery_storage_read_api_filter_push_down"
+  },
+  {
+    "alias_for": "",
     "name": "hsts_max_age"
   },
   {
@@ -1957,6 +1965,14 @@
   },
   {
     "alias_for": "",
+    "name": "max_bytes_before_external_limit_by"
+  },
+  {
+    "alias_for": "",
+    "name": "max_bytes_ratio_before_external_limit_by"
+  },
+  {
+    "alias_for": "",
     "name": "max_bytes_before_external_set"
   },
   {
@@ -2845,6 +2861,10 @@
   },
   {
     "alias_for": "",
+    "name": "drop_partition_removes_parts_immediately"
+  },
+  {
+    "alias_for": "",
     "name": "enable_scalar_subquery_optimization"
   },
   {
@@ -3118,6 +3138,10 @@
   {
     "alias_for": "",
     "name": "enable_scopes_for_with_statement"
+  },
+  {
+    "alias_for": "",
+    "name": "implicit_merge_of_aggregate_function_states"
   },
   {
     "alias_for": "",
@@ -5441,6 +5465,18 @@
   },
   {
     "alias_for": "",
+    "name": "iceberg_insert_merge_manifests"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_manifest_min_count_to_merge"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_manifest_target_size_bytes"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_insert_single_manifest_for_all_partitions"
   },
   {
@@ -5790,6 +5826,10 @@
   {
     "alias_for": "",
     "name": "unique_key_probe_implementation"
+  },
+  {
+    "alias_for": "",
+    "name": "unique_key_sst_reader_cache_max_probe_rows"
   },
   {
     "alias_for": "",
