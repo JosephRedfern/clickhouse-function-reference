@@ -2165,6 +2165,10 @@
   },
   {
     "alias_for": "",
+    "name": "max_external_merge_fan_in"
+  },
+  {
+    "alias_for": "",
     "name": "join_on_disk_max_files_to_merge"
   },
   {
@@ -5553,6 +5557,10 @@
   },
   {
     "alias_for": "",
+    "name": "query_plan_remove_unused_subcolumns"
+  },
+  {
+    "alias_for": "",
     "name": "kill_throw_if_noop"
   },
   {
@@ -5858,6 +5866,10 @@
   {
     "alias_for": "",
     "name": "enable_gdeflate_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_minlz_codec"
   },
   {
     "alias_for": "",
@@ -7138,6 +7150,10 @@
   {
     "alias_for": "",
     "name": "input_format_parquet_filter_push_down"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_skip_prewhere_for_matching_row_groups"
   },
   {
     "alias_for": "",
