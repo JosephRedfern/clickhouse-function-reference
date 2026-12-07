@@ -5081,6 +5081,10 @@
   },
   {
     "alias_for": "",
+    "name": "automatic_parallel_replicas_max_counted_ranges"
+  },
+  {
+    "alias_for": "",
     "name": "automatic_parallel_replicas_statistics_drift_ratio"
   },
   {
@@ -5837,10 +5841,6 @@
   },
   {
     "alias_for": "",
-    "name": "unique_key_sst_reader_cache_max_probe_rows"
-  },
-  {
-    "alias_for": "",
     "name": "enable_unique_key"
   },
   {
@@ -5862,6 +5862,10 @@
   {
     "alias_for": "",
     "name": "enable_wallaby_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_t64_codec_mask_variants"
   },
   {
     "alias_for": "",
@@ -6218,6 +6222,10 @@
   {
     "alias_for": "",
     "name": "distributed_plan_max_buffered_log_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_mssql"
   },
   {
     "alias_for": "",
