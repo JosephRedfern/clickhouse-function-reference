@@ -5805,6 +5805,10 @@
   },
   {
     "alias_for": "",
+    "name": "enable_keyed_recursive_cte"
+  },
+  {
+    "alias_for": "",
     "name": "enable_ipcrypt"
   },
   {
@@ -6201,6 +6205,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_plan_exchange_max_held_state_packet_bytes"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_plan_max_rows_to_broadcast"
   },
   {
@@ -6226,6 +6234,10 @@
   {
     "alias_for": "",
     "name": "enable_mssql"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_oracle"
   },
   {
     "alias_for": "",
@@ -7249,6 +7261,14 @@
   },
   {
     "alias_for": "",
+    "name": "input_format_parquet_filesystem_cache_min_bytes_for_seek"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_filesystem_cache_min_column_chunk_bytes_for_page_read"
+  },
+  {
+    "alias_for": "",
     "name": "input_format_parquet_enable_row_group_prefetch"
   },
   {
@@ -8262,6 +8282,30 @@
   {
     "alias_for": "",
     "name": "output_format_puffin_sequence_number"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_sheet"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_range"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_header"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_skip_empty_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_xlsx_sheet_name"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_xlsx_write_header"
   },
   {
     "alias_for": "",
