@@ -2885,6 +2885,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_trivial_min_max_query"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_trivial_count_with_sparsity_filter"
   },
   {
@@ -5781,6 +5785,10 @@
   },
   {
     "alias_for": "",
+    "name": "use_ai_call_result_cache"
+  },
+  {
+    "alias_for": "",
     "name": "enable_materialized_postgresql_table"
   },
   {
@@ -5802,10 +5810,6 @@
   {
     "alias_for": "",
     "name": "allow_experimental_hash_functions"
-  },
-  {
-    "alias_for": "",
-    "name": "enable_keyed_recursive_cte"
   },
   {
     "alias_for": "",
