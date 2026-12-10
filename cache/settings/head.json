@@ -901,6 +901,10 @@
   },
   {
     "alias_for": "",
+    "name": "compile_regular_expressions_to_bitstreams"
+  },
+  {
+    "alias_for": "",
     "name": "compile_aggregate_expressions"
   },
   {
@@ -1846,6 +1850,10 @@
   {
     "alias_for": "",
     "name": "opentelemetry_start_trace_probability"
+  },
+  {
+    "alias_for": "",
+    "name": "reattach_tables_before_query_execution_probability"
   },
   {
     "alias_for": "",
@@ -5097,6 +5105,10 @@
   },
   {
     "alias_for": "",
+    "name": "automatic_parallel_replicas_min_bytes_per_replica_thread"
+  },
+  {
+    "alias_for": "",
     "name": "automatic_parallel_replicas_ignore_thresholds"
   },
   {
@@ -5882,6 +5894,10 @@
   {
     "alias_for": "",
     "name": "enable_minlz_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_misa77_codec"
   },
   {
     "alias_for": "",
@@ -8190,6 +8206,14 @@
   {
     "alias_for": "",
     "name": "output_format_vortex_string_as_string"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_vortex_compression"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_vortex_compression_by_column"
   },
   {
     "alias_for": "",

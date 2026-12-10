@@ -1200,6 +1200,9 @@
     "name": "ON DELETE"
   },
   {
+    "name": "ON LOCAL GROUP"
+  },
+  {
     "name": "ON UPDATE"
   },
   {
