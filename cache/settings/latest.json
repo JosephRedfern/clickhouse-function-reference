@@ -4973,6 +4973,10 @@
   },
   {
     "alias_for": "",
+    "name": "automatic_parallel_replicas_min_bytes_per_replica_thread"
+  },
+  {
+    "alias_for": "",
     "name": "automatic_parallel_replicas_ignore_thresholds"
   },
   {

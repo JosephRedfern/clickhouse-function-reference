@@ -2729,18 +2729,6 @@
   },
   {
     "alias_for": "",
-    "name": "dynamic_disk_allow_from_env"
-  },
-  {
-    "alias_for": "",
-    "name": "dynamic_disk_allow_include"
-  },
-  {
-    "alias_for": "",
-    "name": "dynamic_disk_allow_from_zk"
-  },
-  {
-    "alias_for": "",
     "name": "s3_allow_server_credentials_in_user_queries"
   },
   {
@@ -7073,6 +7061,18 @@
   },
   {
     "alias_for": "",
+    "name": "dynamic_disk_allow_from_env"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_include"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_from_zk"
+  },
+  {
+    "alias_for": "",
     "name": "format_csv_delimiter"
   },
   {
@@ -7402,6 +7402,14 @@
   {
     "alias_for": "",
     "name": "input_format_protobuf_skip_fields_with_unsupported_types_in_schema_inference"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_pcap_max_block_size"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_pcap_prefer_block_bytes"
   },
   {
     "alias_for": "",
@@ -8217,6 +8225,10 @@
   },
   {
     "alias_for": "",
+    "name": "output_format_vortex_parallel_encoding"
+  },
+  {
+    "alias_for": "",
     "name": "output_format_orc_string_as_string"
   },
   {
@@ -8394,6 +8406,58 @@
   {
     "alias_for": "",
     "name": "output_format_image_streaming_animation"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_type"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_output"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_x"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_y"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_series"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_value"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_title"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_text_width"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_text_height"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_image_width"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_image_height"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_grid_size"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_max_rows"
   },
   {
     "alias_for": "",
