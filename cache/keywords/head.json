@@ -753,6 +753,9 @@
     "name": "HIERARCHICAL"
   },
   {
+    "name": "HOP"
+  },
+  {
     "name": "HOST"
   },
   {
@@ -1744,6 +1747,9 @@
   },
   {
     "name": "TTL"
+  },
+  {
+    "name": "TUMBLE"
   },
   {
     "name": "TYPE"
