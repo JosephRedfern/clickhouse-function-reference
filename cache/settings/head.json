@@ -985,6 +985,10 @@
   },
   {
     "alias_for": "",
+    "name": "group_by_unwrap_nested_tuples"
+  },
+  {
+    "alias_for": "",
     "name": "skip_unavailable_shards"
   },
   {
@@ -5013,6 +5017,10 @@
   },
   {
     "alias_for": "",
+    "name": "use_iceberg_top_k_file_pruning"
+  },
+  {
+    "alias_for": "",
     "name": "use_datalake_metadata_statistics"
   },
   {
@@ -5618,10 +5626,6 @@
   {
     "alias_for": "",
     "name": "optimize_const_name_size"
-  },
-  {
-    "alias_for": "",
-    "name": "serialize_string_in_memory_with_zero_byte"
   },
   {
     "alias_for": "",
@@ -7070,6 +7074,10 @@
   {
     "alias_for": "",
     "name": "enable_adaptive_memory_spill_scheduler"
+  },
+  {
+    "alias_for": "",
+    "name": "serialize_string_in_memory_with_zero_byte"
   },
   {
     "alias_for": "",
