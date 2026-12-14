@@ -6041,6 +6041,14 @@
   },
   {
     "alias_for": "",
+    "name": "enable_database_overlay"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_database_cluster"
+  },
+  {
+    "alias_for": "",
     "name": "allow_nullable_tuple_in_extracted_subcolumns"
   },
   {
@@ -6218,6 +6226,10 @@
   {
     "alias_for": "",
     "name": "distributed_plan_max_rows_to_broadcast"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_plan_worker_query_lease_ms"
   },
   {
     "alias_for": "",
