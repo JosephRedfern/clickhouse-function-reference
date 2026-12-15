@@ -771,6 +771,9 @@
     "name": "HYPOTHETICAL"
   },
   {
+    "name": "ICEBERG WAREHOUSE"
+  },
+  {
     "name": "ID"
   },
   {
@@ -1654,6 +1657,9 @@
   },
   {
     "name": "SUBPARTITIONS"
+  },
+  {
+    "name": "SUBSTRAIT"
   },
   {
     "name": "SUSPEND"

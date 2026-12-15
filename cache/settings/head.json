@@ -5893,6 +5893,10 @@
   },
   {
     "alias_for": "",
+    "name": "allow_experimental_codecs_in_received_data"
+  },
+  {
+    "alias_for": "",
     "name": "throw_on_unsupported_query_inside_transaction"
   },
   {
@@ -6221,6 +6225,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_plan_exchange_max_packet_bytes"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_plan_exchange_max_held_state_packet_bytes"
   },
   {
@@ -6458,6 +6466,10 @@
   {
     "alias_for": "enable_eval_table_function",
     "name": "allow_experimental_eval_table_function"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_substrait"
   },
   {
     "alias_for": "",
