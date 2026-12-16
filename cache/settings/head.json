@@ -3129,6 +3129,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_insert_select_in_order"
+  },
+  {
+    "alias_for": "",
     "name": "allow_non_metadata_alters"
   },
   {
@@ -4018,6 +4022,10 @@
   {
     "alias_for": "",
     "name": "query_plan_max_set_size_for_projection_match"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_amac_in_hash_join"
   },
   {
     "alias_for": "",
@@ -6042,14 +6050,6 @@
   {
     "alias_for": "enable_database_materialized_postgresql",
     "name": "allow_experimental_database_materialized_postgresql"
-  },
-  {
-    "alias_for": "",
-    "name": "enable_database_overlay"
-  },
-  {
-    "alias_for": "",
-    "name": "enable_database_cluster"
   },
   {
     "alias_for": "",
