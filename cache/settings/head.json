@@ -853,6 +853,10 @@
   },
   {
     "alias_for": "",
+    "name": "allow_suspicious_aggregate_function_version_0"
+  },
+  {
+    "alias_for": "",
     "name": "allow_suspicious_primary_key"
   },
   {
@@ -4401,6 +4405,10 @@
   },
   {
     "alias_for": "",
+    "name": "page_cache_max_blocks_per_read"
+  },
+  {
+    "alias_for": "",
     "name": "load_marks_asynchronously"
   },
   {
@@ -4610,6 +4618,10 @@
   {
     "alias_for": "",
     "name": "distributed_cache_write_request_max_tries"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_cache_retry_range"
   },
   {
     "alias_for": "",
@@ -4902,6 +4914,10 @@
   {
     "alias_for": "",
     "name": "default_materialized_view_sql_security"
+  },
+  {
+    "alias_for": "",
+    "name": "default_streaming_table_sql_security"
   },
   {
     "alias_for": "",
@@ -5677,6 +5693,10 @@
   },
   {
     "alias_for": "",
+    "name": "shared_merge_tree_max_replica_delay_for_sequential_consistency"
+  },
+  {
+    "alias_for": "",
     "name": "max_bytes_before_external_join"
   },
   {
@@ -5818,6 +5838,10 @@
   {
     "alias_for": "",
     "name": "allow_experimental_hash_functions"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_keyed_recursive_cte"
   },
   {
     "alias_for": "",
@@ -7690,6 +7714,10 @@
   {
     "alias_for": "",
     "name": "output_format_native_use_flattened_dynamic_and_json_serialization"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_native_write_header_for_empty_result"
   },
   {
     "alias_for": "",
