@@ -3509,6 +3509,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_rewrite_aggregate_function_or_null"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_rewrite_array_exists_to_has"
   },
   {
@@ -5001,6 +5005,10 @@
   },
   {
     "alias_for": "",
+    "name": "delta_lake_report_scan_totals_upfront"
+  },
+  {
+    "alias_for": "",
     "name": "delta_lake_insert_max_rows_in_data_file"
   },
   {
@@ -6018,10 +6026,6 @@
   {
     "alias_for": "",
     "name": "use_text_index_like_evaluation_by_dictionary_scan"
-  },
-  {
-    "alias_for": "",
-    "name": "use_text_index_for_substring_search"
   },
   {
     "alias_for": "",
