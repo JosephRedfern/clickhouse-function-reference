@@ -985,6 +985,10 @@
   },
   {
     "alias_for": "",
+    "name": "function_concat_appends_elements_to_arrays_and_tuples"
+  },
+  {
+    "alias_for": "",
     "name": "group_by_use_nulls"
   },
   {
@@ -1310,6 +1314,10 @@
   {
     "alias_for": "",
     "name": "materialize_statistics_on_insert_max_table_size"
+  },
+  {
+    "alias_for": "",
+    "name": "exclude_materialize_statistics_on_insert"
   },
   {
     "alias_for": "",
@@ -1965,6 +1973,10 @@
   },
   {
     "alias_for": "",
+    "name": "min_bytes_before_external_sort"
+  },
+  {
+    "alias_for": "",
     "name": "max_bytes_before_remerge_sort"
   },
   {
@@ -2573,6 +2585,10 @@
   },
   {
     "alias_for": "",
+    "name": "adaptive_aggregator_combine_rows"
+  },
+  {
+    "alias_for": "adaptive_aggregator_combine_rows",
     "name": "adaptive_aggregator_combine_arg_min_max"
   },
   {
@@ -4686,6 +4702,10 @@
   {
     "alias_for": "",
     "name": "write_through_distributed_cache_buffer_size"
+  },
+  {
+    "alias_for": "",
+    "name": "write_through_distributed_cache_skip_object_storage_write"
   },
   {
     "alias_for": "",
@@ -7690,6 +7710,10 @@
   {
     "alias_for": "",
     "name": "input_format_tsv_crlf_end_of_line"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_text_batch_parsing"
   },
   {
     "alias_for": "",
