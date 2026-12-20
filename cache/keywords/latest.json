@@ -696,6 +696,9 @@
     "name": "FUNCTION"
   },
   {
+    "name": "GCS"
+  },
+  {
     "name": "GLOBAL IN"
   },
   {
@@ -748,6 +751,9 @@
   },
   {
     "name": "HIERARCHICAL"
+  },
+  {
+    "name": "HOP"
   },
   {
     "name": "HOST"
@@ -1195,6 +1201,9 @@
   },
   {
     "name": "ON DELETE"
+  },
+  {
+    "name": "ON LOCAL GROUP"
   },
   {
     "name": "ON UPDATE"
@@ -1738,6 +1747,9 @@
   },
   {
     "name": "TTL"
+  },
+  {
+    "name": "TUMBLE"
   },
   {
     "name": "TYPE"

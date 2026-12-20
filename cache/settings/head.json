@@ -649,6 +649,10 @@
   },
   {
     "alias_for": "",
+    "name": "use_lz4_library_compression"
+  },
+  {
+    "alias_for": "",
     "name": "use_uncompressed_cache"
   },
   {
@@ -6354,6 +6358,10 @@
   {
     "alias_for": "",
     "name": "cascades_aggregation_pushdown"
+  },
+  {
+    "alias_for": "",
+    "name": "cascades_distinct_aggregation_split"
   },
   {
     "alias_for": "",

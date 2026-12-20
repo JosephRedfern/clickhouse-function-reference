@@ -97,6 +97,10 @@
   },
   {
     "alias_for": "",
+    "name": "max_generic_compression_threads"
+  },
+  {
+    "alias_for": "",
     "name": "max_insert_delayed_streams_for_parallel_write"
   },
   {
@@ -130,6 +134,10 @@
   {
     "alias_for": "",
     "name": "use_concurrency_control_for_max_threads"
+  },
+  {
+    "alias_for": "",
+    "name": "use_concurrency_control_for_indexes"
   },
   {
     "alias_for": "",
@@ -230,6 +238,10 @@
   {
     "alias_for": "",
     "name": "rabbitmq_max_wait_ms"
+  },
+  {
+    "alias_for": "",
+    "name": "pulsar_max_wait_ms"
   },
   {
     "alias_for": "",
@@ -381,7 +393,15 @@
   },
   {
     "alias_for": "",
+    "name": "s3_list_object_parallelism"
+  },
+  {
+    "alias_for": "",
     "name": "s3_use_adaptive_timeouts"
+  },
+  {
+    "alias_for": "",
+    "name": "s3_request_payer"
   },
   {
     "alias_for": "",
@@ -434,6 +454,10 @@
   {
     "alias_for": "",
     "name": "s3_validate_etag_on_read"
+  },
+  {
+    "alias_for": "",
+    "name": "use_native_gcs"
   },
   {
     "alias_for": "",
@@ -605,6 +629,14 @@
   },
   {
     "alias_for": "",
+    "name": "bigquery_use_storage_read_api"
+  },
+  {
+    "alias_for": "",
+    "name": "bigquery_storage_read_api_filter_push_down"
+  },
+  {
+    "alias_for": "",
     "name": "hsts_max_age"
   },
   {
@@ -753,6 +785,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_move_to_prewhere_respect_short_circuit"
+  },
+  {
+    "alias_for": "",
     "name": "apply_string_filters_during_scan"
   },
   {
@@ -865,6 +901,10 @@
   },
   {
     "alias_for": "",
+    "name": "compile_regular_expressions_to_bitstreams"
+  },
+  {
+    "alias_for": "",
     "name": "compile_aggregate_expressions"
   },
   {
@@ -942,6 +982,10 @@
   {
     "alias_for": "",
     "name": "group_by_use_nulls"
+  },
+  {
+    "alias_for": "",
+    "name": "group_by_unwrap_nested_tuples"
   },
   {
     "alias_for": "",
@@ -1349,6 +1393,18 @@
   },
   {
     "alias_for": "",
+    "name": "log_query_plans_probability"
+  },
+  {
+    "alias_for": "",
+    "name": "log_query_plans_time"
+  },
+  {
+    "alias_for": "",
+    "name": "log_query_plans_join_matches"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_product_mode"
   },
   {
@@ -1542,6 +1598,14 @@
   {
     "alias_for": "",
     "name": "query_plan_join_shard_by_pk_ranges"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_join_shard_by_partitions"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_join_multiway_merge"
   },
   {
     "alias_for": "",
@@ -1793,6 +1857,10 @@
   },
   {
     "alias_for": "",
+    "name": "reattach_tables_before_query_execution_probability"
+  },
+  {
+    "alias_for": "",
     "name": "opentelemetry_start_keeper_trace_probability"
   },
   {
@@ -1906,6 +1974,14 @@
   {
     "alias_for": "",
     "name": "max_bytes_ratio_before_external_distinct"
+  },
+  {
+    "alias_for": "",
+    "name": "max_bytes_before_external_limit_by"
+  },
+  {
+    "alias_for": "",
+    "name": "max_bytes_ratio_before_external_limit_by"
   },
   {
     "alias_for": "",
@@ -2098,6 +2174,10 @@
   {
     "alias_for": "",
     "name": "partial_merge_join_rows_in_right_blocks"
+  },
+  {
+    "alias_for": "",
+    "name": "max_external_merge_fan_in"
   },
   {
     "alias_for": "",
@@ -2489,7 +2569,15 @@
   },
   {
     "alias_for": "",
+    "name": "adaptive_aggregator_combine_arg_min_max"
+  },
+  {
+    "alias_for": "",
     "name": "read_in_order_use_buffering"
+  },
+  {
+    "alias_for": "",
+    "name": "read_in_order_max_bytes_to_prefetch"
   },
   {
     "alias_for": "",
@@ -2645,18 +2733,6 @@
   },
   {
     "alias_for": "",
-    "name": "dynamic_disk_allow_from_env"
-  },
-  {
-    "alias_for": "",
-    "name": "dynamic_disk_allow_include"
-  },
-  {
-    "alias_for": "",
-    "name": "dynamic_disk_allow_from_zk"
-  },
-  {
-    "alias_for": "",
     "name": "s3_allow_server_credentials_in_user_queries"
   },
   {
@@ -2785,6 +2861,14 @@
   },
   {
     "alias_for": "",
+    "name": "truncate_removes_parts_immediately"
+  },
+  {
+    "alias_for": "",
+    "name": "drop_partition_removes_parts_immediately"
+  },
+  {
+    "alias_for": "",
     "name": "enable_scalar_subquery_optimization"
   },
   {
@@ -2798,6 +2882,10 @@
   {
     "alias_for": "",
     "name": "optimize_trivial_group_by_limit_query"
+  },
+  {
+    "alias_for": "",
+    "name": "optimize_trivial_min_max_query"
   },
   {
     "alias_for": "",
@@ -2846,6 +2934,10 @@
   {
     "alias_for": "",
     "name": "optimize_normalize_count_variants"
+  },
+  {
+    "alias_for": "",
+    "name": "optimize_redundant_distinct_in_aggregate_functions"
   },
   {
     "alias_for": "",
@@ -3057,6 +3149,10 @@
   },
   {
     "alias_for": "",
+    "name": "implicit_merge_of_aggregate_function_states"
+  },
+  {
+    "alias_for": "",
     "name": "aggregate_functions_null_for_empty"
   },
   {
@@ -3237,6 +3333,10 @@
   },
   {
     "alias_for": "",
+    "name": "iceberg_metadata_previous_versions_max"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_data_file_size_lower_threshold_compaction"
   },
   {
@@ -3278,10 +3378,6 @@
   {
     "alias_for": "",
     "name": "iceberg_compaction_data_cleanup"
-  },
-  {
-    "alias_for": "",
-    "name": "iceberg_compaction_commit_batch_size"
   },
   {
     "alias_for": "",
@@ -3386,6 +3482,10 @@
   {
     "alias_for": "",
     "name": "merge_tree_storage_snapshot_sleep_ms"
+  },
+  {
+    "alias_for": "",
+    "name": "force_primary_key_reverse_order"
   },
   {
     "alias_for": "",
@@ -3529,6 +3629,10 @@
   },
   {
     "alias_for": "",
+    "name": "window_sliding_aggregation_min_frame_rows"
+  },
+  {
+    "alias_for": "",
     "name": "min_hit_rate_to_use_consecutive_keys_optimization"
   },
   {
@@ -3665,6 +3769,10 @@
   },
   {
     "alias_for": "",
+    "name": "rewrite_intersect_except_distinct_to_join"
+  },
+  {
+    "alias_for": "",
     "name": "max_streams_for_union_step"
   },
   {
@@ -3757,6 +3865,10 @@
   },
   {
     "alias_for": "",
+    "name": "query_plan_push_down_limit_below_limit_by"
+  },
+  {
+    "alias_for": "",
     "name": "query_plan_fuse_filter_into_array_join"
   },
   {
@@ -3794,6 +3906,10 @@
   {
     "alias_for": "",
     "name": "query_plan_short_circuit_constant_false_join"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_remove_unused_joins"
   },
   {
     "alias_for": "",
@@ -4002,6 +4118,10 @@
   {
     "alias_for": "",
     "name": "http_allow_table_as_file"
+  },
+  {
+    "alias_for": "",
+    "name": "http_put_create_table_with_inferred_schema_if_not_exists"
   },
   {
     "alias_for": "",
@@ -4273,6 +4393,10 @@
   },
   {
     "alias_for": "",
+    "name": "page_cache_max_blocks_per_read"
+  },
+  {
+    "alias_for": "",
     "name": "load_marks_asynchronously"
   },
   {
@@ -4485,6 +4609,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_cache_retry_range"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_cache_receive_response_wait_milliseconds"
   },
   {
@@ -4618,6 +4746,10 @@
   {
     "alias_for": "",
     "name": "optimize_inverse_dictionary_lookup"
+  },
+  {
+    "alias_for": "",
+    "name": "throw_on_unknown_storage_setting"
   },
   {
     "alias_for": "",
@@ -4893,6 +5025,10 @@
   },
   {
     "alias_for": "",
+    "name": "use_iceberg_top_k_file_pruning"
+  },
+  {
+    "alias_for": "",
     "name": "use_datalake_metadata_statistics"
   },
   {
@@ -5105,11 +5241,19 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_index_analysis_on_stateless_workers"
+  },
+  {
+    "alias_for": "",
     "name": "allow_database_iceberg"
   },
   {
     "alias_for": "allow_database_iceberg",
     "name": "allow_experimental_database_iceberg"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_table_namespaces"
   },
   {
     "alias_for": "",
@@ -5218,6 +5362,10 @@
   {
     "alias_for": "",
     "name": "vector_search_use_quantized_codes"
+  },
+  {
+    "alias_for": "",
+    "name": "vector_search_quantized_codes_with_rescoring"
   },
   {
     "alias_for": "",
@@ -5337,11 +5485,43 @@
   },
   {
     "alias_for": "",
+    "name": "iceberg_insert_max_sort_buffer_bytes"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_write_table_statistics_ndv"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_merge_manifests"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_manifest_min_count_to_merge"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_manifest_target_size_bytes"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_insert_single_manifest_for_all_partitions"
   },
   {
     "alias_for": "",
+    "name": "iceberg_insert_snapshot_interval_minutes"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_insert_max_partitions"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_commit_retry_initial_backoff_ms"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_insert_commit_retry_max_backoff_ms"
   },
   {
     "alias_for": "",
@@ -5401,6 +5581,10 @@
   },
   {
     "alias_for": "",
+    "name": "query_plan_remove_unused_subcolumns"
+  },
+  {
+    "alias_for": "",
     "name": "kill_throw_if_noop"
   },
   {
@@ -5453,15 +5637,15 @@
   },
   {
     "alias_for": "",
-    "name": "serialize_string_in_memory_with_zero_byte"
-  },
-  {
-    "alias_for": "",
     "name": "s3_path_filter_limit"
   },
   {
     "alias_for": "",
     "name": "ignore_on_cluster_for_replicated_database"
+  },
+  {
+    "alias_for": "",
+    "name": "json_use_optimized_type_conversion"
   },
   {
     "alias_for": "",
@@ -5493,6 +5677,10 @@
   },
   {
     "alias_for": "",
+    "name": "shared_merge_tree_max_replica_delay_for_sequential_consistency"
+  },
+  {
+    "alias_for": "",
     "name": "max_bytes_before_external_join"
   },
   {
@@ -5510,6 +5698,10 @@
   {
     "alias_for": "",
     "name": "enable_robin_hood_hash_for_joins"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_robin_hood_hash_under_memory_pressure"
   },
   {
     "alias_for": "",
@@ -5605,7 +5797,7 @@
   },
   {
     "alias_for": "",
-    "name": "ai_function_allow_insecure_endpoint"
+    "name": "use_ai_call_result_cache"
   },
   {
     "alias_for": "",
@@ -5633,6 +5825,10 @@
   },
   {
     "alias_for": "",
+    "name": "enable_keyed_recursive_cte"
+  },
+  {
+    "alias_for": "",
     "name": "enable_ipcrypt"
   },
   {
@@ -5654,6 +5850,10 @@
   {
     "alias_for": "",
     "name": "time_series_prefer_recent_samples_table"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_pulsar"
   },
   {
     "alias_for": "",
@@ -5685,7 +5885,23 @@
   },
   {
     "alias_for": "",
+    "name": "enable_wallaby_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_t64_codec_mask_variants"
+  },
+  {
+    "alias_for": "",
     "name": "enable_gdeflate_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_minlz_codec"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_misa77_codec"
   },
   {
     "alias_for": "",
@@ -5782,6 +5998,10 @@
   {
     "alias_for": "",
     "name": "use_text_index_like_evaluation_by_dictionary_scan"
+  },
+  {
+    "alias_for": "",
+    "name": "use_text_index_for_substring_search"
   },
   {
     "alias_for": "",
@@ -5905,10 +6125,6 @@
   },
   {
     "alias_for": "",
-    "name": "enable_adaptive_memory_spill_scheduler"
-  },
-  {
-    "alias_for": "",
     "name": "allow_delta_lake_create_table"
   },
   {
@@ -6013,7 +6229,19 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_plan_formats_version"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_plan_exchange_max_held_state_packet_bytes"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_plan_max_rows_to_broadcast"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_plan_worker_query_lease_ms"
   },
   {
     "alias_for": "",
@@ -6034,6 +6262,14 @@
   {
     "alias_for": "",
     "name": "distributed_plan_max_buffered_log_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_mssql"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_oracle"
   },
   {
     "alias_for": "",
@@ -6237,6 +6473,22 @@
   },
   {
     "alias_for": "",
+    "name": "allow_experimental_gpu_aggregation"
+  },
+  {
+    "alias_for": "",
+    "name": "gpu_aggregation_batch_bytes"
+  },
+  {
+    "alias_for": "",
+    "name": "gpu_aggregation_hash_table"
+  },
+  {
+    "alias_for": "",
+    "name": "gpu_aggregation_readers"
+  },
+  {
+    "alias_for": "",
     "name": "iceberg_compaction_max_rows_in_data_file"
   },
   {
@@ -6246,6 +6498,10 @@
   {
     "alias_for": "",
     "name": "iceberg_data_file_size_upper_threshold_compaction"
+  },
+  {
+    "alias_for": "",
+    "name": "iceberg_compaction_commit_batch_size"
   },
   {
     "alias_for": "",
@@ -6841,6 +7097,30 @@
   },
   {
     "alias_for": "",
+    "name": "enable_adaptive_memory_spill_scheduler"
+  },
+  {
+    "alias_for": "",
+    "name": "serialize_string_in_memory_with_zero_byte"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_from_env"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_include"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_from_zk"
+  },
+  {
+    "alias_for": "",
+    "name": "ai_function_allow_insecure_endpoint"
+  },
+  {
+    "alias_for": "",
     "name": "format_csv_delimiter"
   },
   {
@@ -6886,6 +7166,10 @@
   {
     "alias_for": "",
     "name": "input_format_csv_arrays_as_nested_csv"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_skip_duplicated_fields"
   },
   {
     "alias_for": "",
@@ -6954,6 +7238,10 @@
   {
     "alias_for": "",
     "name": "input_format_parquet_filter_push_down"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_skip_prewhere_for_matching_row_groups"
   },
   {
     "alias_for": "",
@@ -7029,11 +7317,23 @@
   },
   {
     "alias_for": "",
+    "name": "input_format_vortex_max_block_size"
+  },
+  {
+    "alias_for": "",
     "name": "input_format_parquet_allow_missing_columns"
   },
   {
     "alias_for": "",
     "name": "input_format_parquet_local_file_min_bytes_for_seek"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_filesystem_cache_min_bytes_for_seek"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_filesystem_cache_min_column_chunk_bytes_for_page_read"
   },
   {
     "alias_for": "",
@@ -7150,6 +7450,14 @@
   {
     "alias_for": "",
     "name": "input_format_protobuf_skip_fields_with_unsupported_types_in_schema_inference"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_pcap_max_block_size"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_pcap_prefer_block_bytes"
   },
   {
     "alias_for": "",
@@ -7689,6 +7997,10 @@
   },
   {
     "alias_for": "",
+    "name": "output_format_parquet_use_data_page_v2"
+  },
+  {
+    "alias_for": "",
     "name": "output_format_avro_codec"
   },
   {
@@ -7953,6 +8265,18 @@
   },
   {
     "alias_for": "",
+    "name": "output_format_vortex_compression"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_vortex_compression_by_column"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_vortex_parallel_encoding"
+  },
+  {
+    "alias_for": "",
     "name": "output_format_orc_string_as_string"
   },
   {
@@ -8049,6 +8373,30 @@
   },
   {
     "alias_for": "",
+    "name": "input_format_excel_sheet"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_range"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_header"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_excel_skip_empty_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_xlsx_sheet_name"
+  },
+  {
+    "alias_for": "",
+    "name": "output_format_xlsx_write_header"
+  },
+  {
+    "alias_for": "",
     "name": "output_format_values_escape_quote_with_quote"
   },
   {
@@ -8106,6 +8454,58 @@
   {
     "alias_for": "",
     "name": "output_format_image_streaming_animation"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_type"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_output"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_x"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_y"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_series"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_value"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_title"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_text_width"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_text_height"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_image_width"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_image_height"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_grid_size"
+  },
+  {
+    "alias_for": "",
+    "name": "chart_max_rows"
   },
   {
     "alias_for": "",
