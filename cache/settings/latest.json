@@ -6057,6 +6057,14 @@
   },
   {
     "alias_for": "",
+    "name": "enable_database_overlay"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_database_cluster"
+  },
+  {
+    "alias_for": "",
     "name": "allow_nullable_tuple_in_extracted_subcolumns"
   },
   {

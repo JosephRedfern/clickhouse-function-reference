@@ -485,6 +485,10 @@
   },
   {
     "alias_for": "",
+    "name": "sftp_throw_on_zero_files_match"
+  },
+  {
+    "alias_for": "",
     "name": "azure_throw_on_zero_files_match"
   },
   {
@@ -494,6 +498,10 @@
   {
     "alias_for": "",
     "name": "hdfs_ignore_file_doesnt_exist"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_ignore_file_doesnt_exist"
   },
   {
     "alias_for": "",
@@ -574,6 +582,26 @@
   {
     "alias_for": "",
     "name": "hdfs_skip_empty_files"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_skip_empty_files"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_strict_host_key_checking"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_max_connections"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_connect_timeout_ms"
+  },
+  {
+    "alias_for": "",
+    "name": "sftp_request_timeout_ms"
   },
   {
     "alias_for": "",
@@ -2749,6 +2777,14 @@
   },
   {
     "alias_for": "",
+    "name": "check_query_verify_projection_deleted_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "check_query_verify_projection_max_aggregate_groups"
+  },
+  {
+    "alias_for": "",
     "name": "allow_drop_detached"
   },
   {
@@ -3182,6 +3218,10 @@
   {
     "alias_for": "",
     "name": "aggregate_functions_null_for_empty"
+  },
+  {
+    "alias_for": "",
+    "name": "lag_lead_use_nulls"
   },
   {
     "alias_for": "",
@@ -4550,6 +4590,10 @@
   {
     "alias_for": "",
     "name": "schema_inference_use_cache_for_hdfs"
+  },
+  {
+    "alias_for": "",
+    "name": "schema_inference_use_cache_for_sftp"
   },
   {
     "alias_for": "",
@@ -6105,6 +6149,14 @@
   },
   {
     "alias_for": "",
+    "name": "enable_database_overlay"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_database_cluster"
+  },
+  {
+    "alias_for": "",
     "name": "allow_nullable_tuple_in_extracted_subcolumns"
   },
   {
@@ -6398,6 +6450,10 @@
   {
     "alias_for": "",
     "name": "join_runtime_filter_from_fixed_hash_table"
+  },
+  {
+    "alias_for": "",
+    "name": "join_runtime_bloom_filter_built_by_join"
   },
   {
     "alias_for": "",
