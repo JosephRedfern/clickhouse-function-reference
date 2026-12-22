@@ -3969,6 +3969,10 @@
   },
   {
     "alias_for": "",
+    "name": "query_plan_push_down_expressions_below_window"
+  },
+  {
+    "alias_for": "",
     "name": "query_plan_convert_outer_join_to_inner_join"
   },
   {
