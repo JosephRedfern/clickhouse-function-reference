@@ -817,6 +817,10 @@
   },
   {
     "alias_for": "",
+    "name": "parquet_adaptive_prewhere_step_order"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_move_to_prewhere_respect_short_circuit"
   },
   {
@@ -1266,6 +1270,10 @@
   {
     "alias_for": "",
     "name": "use_skip_indexes_on_data_read"
+  },
+  {
+    "alias_for": "",
+    "name": "parallel_replicas_evaluate_skip_indexes_per_task"
   },
   {
     "alias_for": "",
@@ -3061,6 +3069,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_functions_to_subcolumns_on_shards"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_using_constraints"
   },
   {
@@ -3438,6 +3450,10 @@
   {
     "alias_for": "",
     "name": "use_parquet_metadata_cache"
+  },
+  {
+    "alias_for": "",
+    "name": "use_vortex_metadata_cache"
   },
   {
     "alias_for": "",
@@ -4066,6 +4082,10 @@
   {
     "alias_for": "",
     "name": "query_plan_lazy_materialization_for_join"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_lazy_materialization_with_ties"
   },
   {
     "alias_for": "",
@@ -4702,6 +4722,14 @@
   {
     "alias_for": "",
     "name": "distributed_cache_receive_timeout_milliseconds"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_cache_clear_cache_timeout_sec"
+  },
+  {
+    "alias_for": "",
+    "name": "distributed_cache_clear_cache_progress_interval_ms"
   },
   {
     "alias_for": "",

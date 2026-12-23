@@ -2725,6 +2725,14 @@
   },
   {
     "alias_for": "",
+    "name": "check_query_verify_projection_deleted_rows"
+  },
+  {
+    "alias_for": "",
+    "name": "check_query_verify_projection_max_aggregate_groups"
+  },
+  {
+    "alias_for": "",
     "name": "allow_drop_detached"
   },
   {
