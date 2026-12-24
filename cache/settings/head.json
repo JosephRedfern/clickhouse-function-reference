@@ -1861,6 +1861,10 @@
   },
   {
     "alias_for": "",
+    "name": "analyze_index_match_key_by_structure"
+  },
+  {
+    "alias_for": "",
     "name": "analyze_index_with_space_filling_curves"
   },
   {
@@ -2798,6 +2802,10 @@
   {
     "alias_for": "",
     "name": "allow_replace_partition_from_empty_source"
+  },
+  {
+    "alias_for": "",
+    "name": "dynamic_disk_allow_include"
   },
   {
     "alias_for": "",
@@ -3958,14 +3966,6 @@
   {
     "alias_for": "",
     "name": "query_plan_fuse_filter_into_array_join"
-  },
-  {
-    "alias_for": "",
-    "name": "query_plan_lower_array_join_function"
-  },
-  {
-    "alias_for": "",
-    "name": "legacy_array_join_function_nondeterministic_evaluation"
   },
   {
     "alias_for": "",
@@ -6393,6 +6393,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_plan_forward_worker_query_log"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_plan_max_buffered_log_rows"
   },
   {
@@ -7253,15 +7257,19 @@
   },
   {
     "alias_for": "",
-    "name": "dynamic_disk_allow_include"
-  },
-  {
-    "alias_for": "",
     "name": "dynamic_disk_allow_from_zk"
   },
   {
     "alias_for": "",
     "name": "ai_function_allow_insecure_endpoint"
+  },
+  {
+    "alias_for": "",
+    "name": "query_plan_lower_array_join_function"
+  },
+  {
+    "alias_for": "",
+    "name": "legacy_array_join_function_nondeterministic_evaluation"
   },
   {
     "alias_for": "",

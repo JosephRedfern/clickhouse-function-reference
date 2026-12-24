@@ -1229,6 +1229,10 @@
   },
   {
     "alias_for": "",
+    "name": "parallel_replicas_evaluate_skip_indexes_per_task"
+  },
+  {
+    "alias_for": "",
     "name": "use_skip_indexes_for_disjunctions"
   },
   {
