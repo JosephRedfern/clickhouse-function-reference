@@ -697,6 +697,10 @@
   },
   {
     "alias_for": "",
+    "name": "columns_cache_wait_for_concurrent_fills"
+  },
+  {
+    "alias_for": "",
     "name": "columns_cache_max_estimated_bytes_to_write_to_cache"
   },
   {
@@ -898,6 +902,10 @@
   {
     "alias_for": "",
     "name": "allow_reserved_column_names"
+  },
+  {
+    "alias_for": "",
+    "name": "allow_nondeterministic_engine_arguments"
   },
   {
     "alias_for": "",
@@ -1158,6 +1166,10 @@
   {
     "alias_for": "",
     "name": "merge_tree_prefetch_json_shared_data_substreams"
+  },
+  {
+    "alias_for": "",
+    "name": "object_shared_data_max_sub_object_paths_to_read_separately"
   },
   {
     "alias_for": "",
@@ -3097,6 +3109,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_comparisons_of_monotonic_functions"
+  },
+  {
+    "alias_for": "",
     "name": "normalize_function_names"
   },
   {
@@ -3522,6 +3538,10 @@
   {
     "alias_for": "",
     "name": "query_cache_min_query_runs"
+  },
+  {
+    "alias_for": "",
+    "name": "query_cache_herd_wait_timeout"
   },
   {
     "alias_for": "",
@@ -6365,6 +6385,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_execution_formats_version"
+  },
+  {
+    "alias_for": "",
     "name": "distributed_plan_exchange_max_held_state_packet_bytes"
   },
   {
@@ -6614,6 +6638,10 @@
   {
     "alias_for": "enable_eval_table_function",
     "name": "allow_experimental_eval_table_function"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_delta_lake_native_metadata_reader"
   },
   {
     "alias_for": "",

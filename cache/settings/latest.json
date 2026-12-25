@@ -6249,7 +6249,7 @@
   },
   {
     "alias_for": "",
-    "name": "distributed_plan_formats_version"
+    "name": "distributed_execution_formats_version"
   },
   {
     "alias_for": "",
