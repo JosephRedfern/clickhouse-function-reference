@@ -1816,7 +1816,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the hour (0-23) of `datetime`. [`UInt8`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": "toHour(datetime)"
   },
   {
@@ -3161,11 +3161,11 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `time` \u2014 Time to round to the start of a half-an-hour length interval. [`DateTime`](/reference/data-types/datetime) or [`Date32`](/reference/data-types/date32) or [`DateTime64`](/reference/data-types/datetime64)\\n- `time_zone` \u2014 Optional. A String type const value or an expression representing the time zone. [`String`](/reference/data-types/string)\\n",
+    "arguments": "- `time` \u2014 Time to round to the start of a half-an-hour length interval. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)\\n- `time_zone` \u2014 Optional. A String type const value or an expression representing the time zone. [`String`](/reference/data-types/string)\\n",
     "case_insensitive": "0",
     "categories": "Dates and Times",
     "create_query": "",
-    "description": "\\nRound the time to the start of a half-an-hour length interval.\\n\\n<Note>\\nAlthough this function can take values of the extended types `Date32` and `DateTime64` as an argument,\\npassing it a time outside the normal range (year 1970 to 2149 for `Date` / 2106 for `DateTime`) will produce wrong results.\\n</Note>\\n    ",
+    "description": "\\nRound the time to the start of a half-an-hour length interval.\\n\\n<Note>\\nAlthough this function can take values of the extended type `DateTime64` as an argument,\\npassing it a time outside the normal range (year 1970 to 2106 for `DateTime`) will produce wrong results.\\n</Note>\\n    ",
     "deterministic": "1",
     "examples": "**Round time to half-hour interval**\\n\\n```sql title=Query\\nSELECT timeSlot(toDateTime(\\'2000-01-02 03:04:05\\', \\'UTC\\'))\\n```\\n\\n```response title=Response\\n\u250c\u2500timeSlot(toDateTime(\\'2000-01-02 03:04:05\\', \\'UTC\\'))\u2500\u2510\\n\u2502                                2000-01-02 03:00:00 \u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\\n```\\n\\n",
     "higher_order": "0",
@@ -3176,7 +3176,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the time rounded to the start of a half-an-hour length interval. [`DateTime`](/reference/data-types/datetime)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "timeSlot(time[, time_zone])"
   },
   {
@@ -8196,7 +8196,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the input value without sub-seconds. [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime64(scaleOf(T), timezoneOf(T)) OR (T : DateOrDateTime, const tz String) -> DateTime64(scaleOf(T), tz)",
+    "signature": "(T : DateTime64) -> DateTime64(scaleOf(T), timezoneOf(T)) OR (T : DateTime64, const tz String) -> DateTime64(scaleOf(T), tz)",
     "syntax": "toStartOfSecond(datetime[, timezone])"
   },
   {
@@ -10936,7 +10936,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the date with time rounded down to the start of the hour. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toStartOfHour(datetime)"
   },
   {
@@ -15001,7 +15001,7 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `date_part` \u2014 The part of the date that you want to extract. [`String`](/reference/data-types/string)\\n- `datetime` \u2014 A date or date with time value. [`Date`](/reference/data-types/date) or [`Date32`](/reference/data-types/date32) or [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)\\n- `timezone` \u2014 Optional. Timezone. [`String`](/reference/data-types/string)\\n",
+    "arguments": "- `date_part` \u2014 The part of the date that you want to extract. [`String`](/reference/data-types/string)\\n- `datetime` \u2014 A date or date with time value. The date parts \\'hour\\', \\'minute\\' and \\'second\\' need a `DateTime` or `DateTime64`. [`Date`](/reference/data-types/date) or [`Date32`](/reference/data-types/date32) or [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)\\n- `timezone` \u2014 Optional. Timezone. [`String`](/reference/data-types/string)\\n",
     "case_insensitive": "1",
     "categories": "Dates and Times",
     "create_query": "",
@@ -15076,7 +15076,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the date with time rounded down to the start of the minute. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toStartOfMinute(datetime)"
   },
   {
@@ -16016,7 +16016,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the millisecond in the minute (0 - 59) of `datetime`. [`UInt16`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt16",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt16",
     "syntax": "toMillisecond(datetime)"
   },
   {
@@ -18036,7 +18036,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the minute of the hour (0 - 59) of `datetime`. [`UInt8`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": "toMinute(datetime)"
   },
   {
@@ -18536,7 +18536,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Input value with sub-milliseconds. [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime64(max(scaleOf(T), 3), timezoneOf(T)) OR (T : DateOrDateTime, const tz String) -> DateTime64(max(scaleOf(T), 3), tz)",
+    "signature": "(T : DateTime64) -> DateTime64(max(scaleOf(T), 3), timezoneOf(T)) OR (T : DateTime64, const tz String) -> DateTime64(max(scaleOf(T), 3), tz)",
     "syntax": "toStartOfMillisecond(datetime[, timezone])"
   },
   {
@@ -18596,7 +18596,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the time component of a date with time in the form of an offset to a fixed point in time (selected as 1970-01-02, currently). [`DateTime`](/reference/data-types/datetime)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (T : DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (T : DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toTimeWithFixedDate(datetime[, timezone])"
   },
   {
@@ -21996,7 +21996,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the microsecond in the second (0 - 999999) of `datetime`. [`UInt32`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt32",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt32",
     "syntax": "toMicrosecond(datetime)"
   },
   {
@@ -23496,7 +23496,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the nanosecond in the second (0 - 999999999) of `datetime`. [`UInt32`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt32",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt32",
     "syntax": "toNanosecond(datetime)"
   },
   {
@@ -24156,7 +24156,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Input value with sub-microseconds [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime64(max(scaleOf(T), 6), timezoneOf(T)) OR (T : DateOrDateTime, const tz String) -> DateTime64(max(scaleOf(T), 6), tz)",
+    "signature": "(T : DateTime64) -> DateTime64(max(scaleOf(T), 6), timezoneOf(T)) OR (T : DateTime64, const tz String) -> DateTime64(max(scaleOf(T), 6), tz)",
     "syntax": "toStartOfMicrosecond(datetime[, timezone])"
   },
   {
@@ -25301,7 +25301,7 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `datetime` \u2014 A date or date with time to round. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)\\n",
+    "arguments": "- `datetime` \u2014 A date with time to round. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)\\n",
     "case_insensitive": "0",
     "categories": "Dates and Times",
     "create_query": "",
@@ -25316,7 +25316,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the date with time rounded to the start of the nearest fifteen-minute interval. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toStartOfFifteenMinutes(datetime)"
   },
   {
@@ -25976,7 +25976,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the second in the minute (0 - 59) of `datetime`. [`UInt8`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": "toSecond(datetime)"
   },
   {
@@ -27036,7 +27036,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the offset from UTC in seconds [`Int32`](/reference/data-types/int-uint)",
-    "signature": "(DateOrDateTime, [String]) -> Int32",
+    "signature": "(DateTime | DateTime64, [String]) -> Int32",
     "syntax": "timezoneOffset(datetime)"
   },
   {
@@ -28176,7 +28176,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the date with time rounded to the start of the nearest ten-minute interval. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toStartOfTenMinutes(datetime)"
   },
   {
@@ -29496,7 +29496,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Input value with nanoseconds. [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime64(max(scaleOf(T), 9), timezoneOf(T)) OR (T : DateOrDateTime, const tz String) -> DateTime64(max(scaleOf(T), 9), tz)",
+    "signature": "(T : DateTime64) -> DateTime64(max(scaleOf(T), 9), timezoneOf(T)) OR (T : DateTime64, const tz String) -> DateTime64(max(scaleOf(T), 9), tz)",
     "syntax": "toStartOfNanosecond(datetime[, timezone])"
   },
   {
@@ -30576,7 +30576,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "Returns the date with time rounded to the start of the nearest five-minute interval. [`DateTime`](/reference/data-types/datetime) or [`DateTime64`](/reference/data-types/datetime64)",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": "toStartOfFiveMinutes(datetime)"
   },
   {
@@ -31096,7 +31096,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": ""
   },
   {
@@ -32216,7 +32216,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": ""
   },
   {
@@ -34216,7 +34216,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt32",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt32",
     "syntax": ""
   },
   {
@@ -34816,7 +34816,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt32",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt32",
     "syntax": ""
   },
   {
@@ -34876,7 +34876,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(T : DateOrDateTime) -> DateTime(timezoneOf(T)) OR (DateOrDateTime, const tz String) -> DateTime(tz)",
+    "signature": "(T : DateTime | DateTime64) -> DateTime(timezoneOf(T)) OR (DateTime | DateTime64, const tz String) -> DateTime(tz)",
     "syntax": ""
   },
   {
@@ -34956,7 +34956,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt16",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt16",
     "syntax": ""
   },
   {
@@ -35036,7 +35036,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> Int32",
+    "signature": "(DateTime | DateTime64, [String]) -> Int32",
     "syntax": ""
   },
   {
@@ -35276,7 +35276,7 @@
     "origin": "System",
     "parameters": "",
     "returned_value": "",
-    "signature": "(DateOrDateTime, [String]) -> UInt8",
+    "signature": "(DateTime | DateTime64, [String]) -> UInt8",
     "syntax": ""
   },
   {

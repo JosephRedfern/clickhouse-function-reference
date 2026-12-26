@@ -3221,6 +3221,10 @@
   },
   {
     "alias_for": "",
+    "name": "ytsaurus_check_table_schema"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_trivial_insert_select"
   },
   {
@@ -6093,10 +6097,6 @@
   },
   {
     "alias_for": "",
-    "name": "allow_experimental_shuffle_query"
-  },
-  {
-    "alias_for": "",
     "name": "enable_streaming_queries"
   },
   {
@@ -7178,6 +7178,10 @@
   {
     "alias_for": "",
     "name": "allow_experimental_database_materialized_mysql"
+  },
+  {
+    "alias_for": "",
+    "name": "allow_experimental_shuffle_query"
   },
   {
     "alias_for": "",
