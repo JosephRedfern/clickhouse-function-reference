@@ -14661,11 +14661,11 @@
   },
   {
     "alias_to": "",
-    "arguments": "- `s` \u2014 String containing valid UTF-8 encoded text. [`String`](/reference/data-types/string)\\n",
+    "arguments": "- `s` \u2014 UTF-8 encoded text. [`String`](/reference/data-types/string)\\n",
     "case_insensitive": "0",
     "categories": "String",
     "create_query": "",
-    "description": "\\nReverses a sequence of Unicode code points in a string.\\nAssumes that the string contains valid UTF-8 encoded text.\\nIf this assumption is violated, no exception is thrown and the result is undefined.\\n",
+    "description": "\\nReverses the order of the Unicode code points in a UTF-8 encoded string.\\nIf the string is not valid UTF-8, each run of bytes that are not part of a UTF-8 sequence is moved as a whole.\\nSince version 27.1, applying the function twice returns the original string for any input.\\n",
     "deterministic": "1",
     "examples": "**Usage example**\\n\\n```sql title=Query\\nSELECT reverseUTF8(\\'ClickHouse\\')\\n```\\n\\n```response title=Response\\nesuoHkcilC\\n```\\n\\n",
     "higher_order": "0",
@@ -36135,7 +36135,7 @@
     "name": "largestTriangleThreeBuckets",
     "origin": "System",
     "parameters": "- `n` \u2014 Number of points in the resulting series. [`UInt64`](/reference/data-types/int-uint)\\n",
-    "returned_value": "Returns an array of tuples with two elements.. [`Array(Tuple(Float64, Float64))`](/reference/data-types/array)",
+    "returned_value": "Returns an array of tuples with two elements. `Date`, `Date32`, `DateTime` and `DateTime64` coordinates keep the type of the argument, including the time zone; other coordinates are returned as `Float64`. [`Array(Tuple(Float64, Float64))`](/reference/data-types/array)",
     "signature": "",
     "syntax": "largestTriangleThreeBuckets(n)(x, y)"
   },
