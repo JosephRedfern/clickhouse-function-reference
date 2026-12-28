@@ -201,6 +201,10 @@
   },
   {
     "alias_for": "",
+    "name": "sync_request_timeout_ms"
+  },
+  {
+    "alias_for": "",
     "name": "tcp_keep_alive_timeout"
   },
   {
@@ -1034,6 +1038,10 @@
   {
     "alias_for": "",
     "name": "group_by_use_nulls"
+  },
+  {
+    "alias_for": "",
+    "name": "group_by_use_nulls_with_totals"
   },
   {
     "alias_for": "",
@@ -3121,6 +3129,10 @@
   },
   {
     "alias_for": "",
+    "name": "optimize_idempotent_and_involutive_functions"
+  },
+  {
+    "alias_for": "",
     "name": "normalize_function_names"
   },
   {
@@ -3338,6 +3350,14 @@
   {
     "alias_for": "",
     "name": "preferred_optimize_projection_name"
+  },
+  {
+    "alias_for": "",
+    "name": "optimize_use_projection_time_keys"
+  },
+  {
+    "alias_for": "optimize_use_projection_time_keys",
+    "name": "optimize_use_projection_day_keys"
   },
   {
     "alias_for": "",
@@ -6237,14 +6257,6 @@
   },
   {
     "alias_for": "",
-    "name": "enable_prql_dialect"
-  },
-  {
-    "alias_for": "enable_prql_dialect",
-    "name": "allow_experimental_prql_dialect"
-  },
-  {
-    "alias_for": "",
     "name": "enable_polyglot_dialect"
   },
   {
@@ -6730,6 +6742,14 @@
   {
     "alias_for": "allow_delta_kernel_rs",
     "name": "allow_experimental_delta_kernel_rs"
+  },
+  {
+    "alias_for": "",
+    "name": "enable_prql_dialect"
+  },
+  {
+    "alias_for": "enable_prql_dialect",
+    "name": "allow_experimental_prql_dialect"
   },
   {
     "alias_for": "",
