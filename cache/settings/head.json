@@ -909,6 +909,10 @@
   },
   {
     "alias_for": "",
+    "name": "allow_default_expressions_that_always_fail"
+  },
+  {
+    "alias_for": "",
     "name": "allow_nondeterministic_engine_arguments"
   },
   {
@@ -1006,6 +1010,10 @@
   {
     "alias_for": "",
     "name": "enable_extended_results_for_datetime_functions"
+  },
+  {
+    "alias_for": "",
+    "name": "allow_implicit_string_conversion_in_like"
   },
   {
     "alias_for": "",
