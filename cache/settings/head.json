@@ -2885,6 +2885,10 @@
   },
   {
     "alias_for": "",
+    "name": "postgresql_decode_bytea"
+  },
+  {
+    "alias_for": "",
     "name": "postgresql_fault_injection_probability"
   },
   {
@@ -5357,6 +5361,14 @@
   },
   {
     "alias_for": "",
+    "name": "parallel_replicas_batches_per_replica"
+  },
+  {
+    "alias_for": "",
+    "name": "parallel_replicas_min_bytes_per_task"
+  },
+  {
+    "alias_for": "",
     "name": "parallel_replicas_local_plan"
   },
   {
@@ -5674,6 +5686,10 @@
   {
     "alias_for": "",
     "name": "iceberg_write_table_statistics_ndv"
+  },
+  {
+    "alias_for": "",
+    "name": "delta_lake_write_table_statistics_ndv"
   },
   {
     "alias_for": "",
@@ -7678,6 +7694,10 @@
   {
     "alias_for": "",
     "name": "input_format_pcap_prefer_block_bytes"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_mcap_allow_truncated_file"
   },
   {
     "alias_for": "",
