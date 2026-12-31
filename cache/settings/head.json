@@ -797,6 +797,10 @@
   },
   {
     "alias_for": "",
+    "name": "distributed_background_insert_max_retries"
+  },
+  {
+    "alias_for": "",
     "name": "optimize_trivial_view_pushdown_to_distributed"
   },
   {
@@ -5513,6 +5517,10 @@
   },
   {
     "alias_for": "",
+    "name": "enable_case_insensitive_syntax"
+  },
+  {
+    "alias_for": "",
     "name": "enable_identifier_resolve_cache"
   },
   {
@@ -6017,11 +6025,11 @@
   },
   {
     "alias_for": "",
-    "name": "allow_experimental_nlp_functions"
+    "name": "allow_nlp_functions"
   },
   {
-    "alias_for": "",
-    "name": "allow_experimental_hash_functions"
+    "alias_for": "allow_nlp_functions",
+    "name": "allow_experimental_nlp_functions"
   },
   {
     "alias_for": "",
@@ -6341,6 +6349,10 @@
   },
   {
     "alias_for": "",
+    "name": "allow_iceberg_compaction"
+  },
+  {
+    "alias_for": "allow_iceberg_compaction",
     "name": "allow_experimental_iceberg_compaction"
   },
   {
@@ -7357,6 +7369,10 @@
   },
   {
     "alias_for": "",
+    "name": "allow_experimental_hash_functions"
+  },
+  {
+    "alias_for": "",
     "name": "format_csv_delimiter"
   },
   {
@@ -7562,6 +7578,10 @@
   {
     "alias_for": "",
     "name": "input_format_parquet_local_file_min_bytes_for_seek"
+  },
+  {
+    "alias_for": "",
+    "name": "input_format_parquet_adaptive_remote_min_bytes_for_seek"
   },
   {
     "alias_for": "",
