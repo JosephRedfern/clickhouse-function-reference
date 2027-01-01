@@ -9485,7 +9485,7 @@
     "case_insensitive": "0",
     "categories": "Type Conversion",
     "create_query": "",
-    "description": "\\nSame as [`formatRow`](#formatRow), but trims the newline character of each row.\\n\\nConverts arbitrary expressions into a string via given format, but removes any trailing newline characters from the result.\\n    ",
+    "description": "\\nSame as [`formatRow`](#formatRow), but trims the newline character of each row.\\n\\nConverts arbitrary expressions into a string via given format, but removes the trailing newline character from the result.\\nBinary formats, such as `RowBinary`, `Protobuf` and `RawBLOB`, do not end a row with a newline, so their output is not changed.\\n    ",
     "deterministic": "1",
     "examples": "**Basic usage**\\n\\n```sql title=Query\\nSELECT formatRowNoNewline(\\'CSV\\', number, \\'good\\')\\nFROM numbers(3)\\n```\\n\\n```response title=Response\\n\u250c\u2500formatRowNoNewline(\\'CSV\\', number, \\'good\\')\u2500\u2510\\n\u2502 0,\"good\"                                  \u2502\\n\u2502 1,\"good\"                                  \u2502\\n\u2502 2,\"good\"                                  \u2502\\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\\n```\\n\\n",
     "higher_order": "0",
